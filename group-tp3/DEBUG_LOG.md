@@ -80,4 +80,18 @@
 -   **My guess:** My existing SSH key was not accepted by GitHub.
 -   **How I checked:** I tested the SSH connection using `ssh -T git@github.com`.
 -   **The fix:** I created a new SSH key, added it to my GitHub account and tested the connection again.
--   **Did it work?** Yes. GitHub successfully authenticated my account.
+-   **Did it work?** Yes. GitHub successfully authenticated my account. 
+  
+             Treasure Map answers
+
+I created my own repository and worked with Git commands.
+
+I checked the repository status using git status.
+
+I learned that I must be inside the repository folder before using Git commands.
+
+I corrected the filename tolmaa.txt to tolma.txt.
+
+I added lavash.txt to the staging area using git add lavash.txt before committing.
+
+I created the correct branch dessert using git switch -c dessert.
